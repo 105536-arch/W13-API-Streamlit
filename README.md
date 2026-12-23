@@ -2,9 +2,7 @@
 
 ## 1. 作品簡介與執行結果
 - **本週目標**：透過 Open-Meteo API 取得即時天氣資料，並整合到原本的 Streamlit App 中。
-- **執行畫面 / 圖表 / 網頁連結**：
-  - GitHub：[W13 GitHub 連結]
-
+- **執行畫面 / 圖表 / 網頁連結**：- GitHub：[W13 GitHub 連結](https://github.com/105536-arch/W13-API-Streamlit)
 ![W13 執行畫面](image.png)
 
 ## 2. 本週核心觀察與 Challenge
